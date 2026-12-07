@@ -20677,7 +20677,7 @@
       "estimated_atr": 422.6461,
       "estimate_updated_at": 1796662800000,
       "last_repriced_candle_close": 1796662800000,
-      "last_checked_ts": 1796664300000,
+      "last_checked_ts": 1796664600000,
       "adx": 28.86,
       "ema20": 47287.36,
       "ema50": 47285.04,
@@ -20693,7 +20693,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796663134967,
-      "last_exit_bar_end": 1796664300000
+      "last_exit_bar_end": 1796664600000
     },
     {
       "id": "LONG-15m-1796663700000",
@@ -20719,11 +20719,13 @@
       "ema20": 47306.7,
       "ema50": 47293.1,
       "ema200": 46601.27,
-      "status": "WAITING",
-      "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order."
+      "status": "INVALIDATED",
+      "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order.",
+      "invalidated_at": 1796664600000,
+      "invalidated_reason": "ADX / EMA50-EMA200 / close-EMA50 / original parent trend"
     }
   ],
-  "updated_at": 1796664339641,
+  "updated_at": 1796664644283,
   "trend": {
     "1D": "YATAY",
     "4H": "SHORT",
