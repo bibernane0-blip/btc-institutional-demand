@@ -20659,11 +20659,11 @@
       "exit_method": "1M_OHLC_STOP_FIRST"
     }
   ],
-  "updated_at": 1796644534711,
+  "updated_at": 1796644841153,
   "trend": {
     "1D": "YATAY",
     "4H": "SHORT",
-    "1H": "SHORT"
+    "1H": "YATAY"
   },
   "settings": {
     "stop_atr": 2.5,
