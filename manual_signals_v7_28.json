@@ -20657,13 +20657,40 @@
       "closed_at": 1796625060000,
       "exit": 48238.242917388685,
       "exit_method": "1M_OHLC_STOP_FIRST"
+    },
+    {
+      "id": "LONG-15m-1796662800000",
+      "side": "LONG",
+      "trend_sources": [
+        "1H"
+      ],
+      "entry_timeframe": "15m",
+      "created_at": 1796662843555,
+      "signal_candle_close": 1796662800000,
+      "expires_at": 1796666400000,
+      "strategy_version": "7.30",
+      "limit_valid_bars": 4,
+      "limit_price": 47287.36,
+      "estimated_stop": 46230.74,
+      "estimated_tp1": 48872.28,
+      "estimated_tp2": 50457.21,
+      "estimated_atr": 422.6461,
+      "estimate_updated_at": 1796662800000,
+      "last_repriced_candle_close": 1796662800000,
+      "last_checked_ts": 1796662843555,
+      "adx": 28.86,
+      "ema20": 47287.36,
+      "ema50": 47285.04,
+      "ema200": 46618.96,
+      "status": "WAITING",
+      "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order."
     }
   ],
-  "updated_at": 1796662537726,
+  "updated_at": 1796662843555,
   "trend": {
     "1D": "YATAY",
     "4H": "SHORT",
-    "1H": "YATAY"
+    "1H": "LONG"
   },
   "settings": {
     "stop_atr": 2.5,
