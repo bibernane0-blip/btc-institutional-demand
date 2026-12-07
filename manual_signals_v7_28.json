@@ -20677,7 +20677,7 @@
       "estimated_atr": 422.6461,
       "estimate_updated_at": 1796662800000,
       "last_repriced_candle_close": 1796662800000,
-      "last_checked_ts": 1796663134967,
+      "last_checked_ts": 1796663400000,
       "adx": 28.86,
       "ema20": 47287.36,
       "ema50": 47285.04,
@@ -20692,10 +20692,11 @@
       "tp2": 50625.12877226335,
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
-      "fill_observed_at": 1796663134967
+      "fill_observed_at": 1796663134967,
+      "last_exit_bar_end": 1796663400000
     }
   ],
-  "updated_at": 1796663134898,
+  "updated_at": 1796663419556,
   "trend": {
     "1D": "YATAY",
     "4H": "SHORT",
