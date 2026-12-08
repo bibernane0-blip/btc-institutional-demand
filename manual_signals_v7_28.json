@@ -20743,7 +20743,7 @@
       "estimated_atr": 2067.421,
       "estimate_updated_at": 1796688000000,
       "last_repriced_candle_close": 1796688000000,
-      "last_checked_ts": 1796698514766,
+      "last_checked_ts": 1796698538072,
       "adx": 41.27,
       "ema20": 47545.96,
       "ema50": 51283.83,
@@ -20752,7 +20752,7 @@
       "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order."
     }
   ],
-  "updated_at": 1796698514270,
+  "updated_at": 1796698537678,
   "trend": {
     "1D": "SHORT",
     "4H": "LONG",
