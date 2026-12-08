@@ -20677,7 +20677,7 @@
       "estimated_atr": 422.6461,
       "estimate_updated_at": 1796662800000,
       "last_repriced_candle_close": 1796662800000,
-      "last_checked_ts": 1796708700000,
+      "last_checked_ts": 1796709000000,
       "adx": 28.86,
       "ema20": 47287.36,
       "ema50": 47285.04,
@@ -20693,7 +20693,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796663134967,
-      "last_exit_bar_end": 1796708700000
+      "last_exit_bar_end": 1796709000000
     },
     {
       "id": "LONG-15m-1796663700000",
@@ -20743,19 +20743,28 @@
       "estimated_atr": 2022.9438,
       "estimate_updated_at": 1796702400000,
       "last_repriced_candle_close": 1796702400000,
-      "last_checked_ts": 1796708736864,
+      "last_checked_ts": 1796709035469,
       "adx": 40.33,
       "ema20": 47499.82,
       "ema50": 51118.22,
       "ema200": 61335.72,
-      "status": "WAITING",
+      "status": "PAPER_OPEN",
       "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order.",
       "limit_updates": [
         {
           "candle_close": 1796702400000,
           "limit_price": 47499.82
         }
-      ]
+      ],
+      "filled_at": 1796709035469,
+      "entry": 47637.1,
+      "atr_at_fill": 1792.0059500803723,
+      "stop": 52117.11487520093,
+      "tp1": 40917.0776871986,
+      "tp2": 34197.055374397205,
+      "tp1_touched": false,
+      "fill_method": "OKX_TICKER_LAST_AT_SCAN",
+      "fill_observed_at": 1796709035469
     },
     {
       "id": "SHORT-4H-1796702400000",
@@ -20776,16 +20785,25 @@
       "estimated_atr": 2022.9438,
       "estimate_updated_at": 1796702400000,
       "last_repriced_candle_close": 1796702400000,
-      "last_checked_ts": 1796708736864,
+      "last_checked_ts": 1796709035469,
       "adx": 40.33,
       "ema20": 47499.82,
       "ema50": 51118.24,
       "ema200": 61451.01,
-      "status": "WAITING",
-      "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order."
+      "status": "PAPER_OPEN",
+      "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order.",
+      "filled_at": 1796709035469,
+      "entry": 47637.1,
+      "atr_at_fill": 1792.0059500803723,
+      "stop": 52117.11487520093,
+      "tp1": 40917.0776871986,
+      "tp2": 34197.055374397205,
+      "tp1_touched": false,
+      "fill_method": "OKX_TICKER_LAST_AT_SCAN",
+      "fill_observed_at": 1796709035469
     }
   ],
-  "updated_at": 1796708736963,
+  "updated_at": 1796709035362,
   "trend": {
     "1D": "SHORT",
     "4H": "LONG",
