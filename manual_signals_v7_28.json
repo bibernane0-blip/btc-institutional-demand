@@ -20677,7 +20677,7 @@
       "estimated_atr": 422.6461,
       "estimate_updated_at": 1796662800000,
       "last_repriced_candle_close": 1796662800000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 28.86,
       "ema20": 47287.36,
       "ema50": 47285.04,
@@ -20693,7 +20693,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796663134967,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796663700000",
@@ -20743,7 +20743,7 @@
       "estimated_atr": 2022.9438,
       "estimate_updated_at": 1796702400000,
       "last_repriced_candle_close": 1796702400000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 40.33,
       "ema20": 47499.82,
       "ema50": 51118.22,
@@ -20765,7 +20765,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796709035469,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "SHORT-4H-1796702400000",
@@ -20786,7 +20786,7 @@
       "estimated_atr": 2022.9438,
       "estimate_updated_at": 1796702400000,
       "last_repriced_candle_close": 1796702400000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 40.33,
       "ema20": 47499.82,
       "ema50": 51118.24,
@@ -20802,7 +20802,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796709035469,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "SHORT-4H-1796716800000",
@@ -20823,7 +20823,7 @@
       "estimated_atr": 1969.7071,
       "estimate_updated_at": 1796716800000,
       "last_repriced_candle_close": 1796716800000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 39.3,
       "ema20": 47510.27,
       "ema50": 50980.64,
@@ -20839,7 +20839,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796717138471,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "SHORT-4H-1796731200000",
@@ -20860,7 +20860,7 @@
       "estimated_atr": 1918.1008,
       "estimate_updated_at": 1796731200000,
       "last_repriced_candle_close": 1796731200000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 38.09,
       "ema20": 47545.0,
       "ema50": 50858.85,
@@ -20876,7 +20876,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796731537069,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "SHORT-4H-1796745600000",
@@ -20897,7 +20897,7 @@
       "estimated_atr": 1872.7265,
       "estimate_updated_at": 1796745600000,
       "last_repriced_candle_close": 1796745600000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 37.47,
       "ema20": 47433.99,
       "ema50": 50683.18,
@@ -20913,7 +20913,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796753438665,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796753700000",
@@ -21231,7 +21231,7 @@
       "estimated_atr": 1830.5767,
       "estimate_updated_at": 1796760000000,
       "last_repriced_candle_close": 1796760000000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 36.98,
       "ema20": 47457.65,
       "ema50": 50565.51,
@@ -21247,7 +21247,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796760337701,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796760000000",
@@ -21394,7 +21394,7 @@
       "estimated_atr": 297.7019,
       "estimate_updated_at": 1796765400000,
       "last_repriced_candle_close": 1796765400000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 31.33,
       "ema20": 47412.86,
       "ema50": 47348.19,
@@ -21424,7 +21424,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796765736072,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796763600000",
@@ -21445,7 +21445,7 @@
       "estimated_atr": 297.7019,
       "estimate_updated_at": 1796765400000,
       "last_repriced_candle_close": 1796765400000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 31.33,
       "ema20": 47412.86,
       "ema50": 47348.19,
@@ -21471,7 +21471,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796765736072,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796764500000",
@@ -21492,7 +21492,7 @@
       "estimated_atr": 297.7019,
       "estimate_updated_at": 1796765400000,
       "last_repriced_candle_close": 1796765400000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 31.33,
       "ema20": 47412.86,
       "ema50": 47348.19,
@@ -21514,7 +21514,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796765736072,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796765400000",
@@ -21535,7 +21535,7 @@
       "estimated_atr": 297.7019,
       "estimate_updated_at": 1796765400000,
       "last_repriced_candle_close": 1796765400000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 31.33,
       "ema20": 47412.86,
       "ema50": 47348.19,
@@ -21551,7 +21551,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796765736072,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796766300000",
@@ -21572,7 +21572,7 @@
       "estimated_atr": 284.8061,
       "estimate_updated_at": 1796767200000,
       "last_repriced_candle_close": 1796767200000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 29.94,
       "ema20": 47429.27,
       "ema50": 47360.27,
@@ -21594,7 +21594,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796767538668,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796767200000",
@@ -21615,7 +21615,7 @@
       "estimated_atr": 284.8061,
       "estimate_updated_at": 1796767200000,
       "last_repriced_candle_close": 1796767200000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 29.94,
       "ema20": 47429.27,
       "ema50": 47360.26,
@@ -21631,7 +21631,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796767538668,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796768100000",
@@ -21652,7 +21652,7 @@
       "estimated_atr": 275.7964,
       "estimate_updated_at": 1796768100000,
       "last_repriced_candle_close": 1796768100000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 28.66,
       "ema20": 47430.76,
       "ema50": 47363.57,
@@ -21668,7 +21668,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796768739067,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796769000000",
@@ -21689,7 +21689,7 @@
       "estimated_atr": 245.9354,
       "estimate_updated_at": 1796771700000,
       "last_repriced_candle_close": 1796771700000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 26.51,
       "ema20": 47462.81,
       "ema50": 47387.64,
@@ -21719,7 +21719,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796772034862,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796769900000",
@@ -21740,7 +21740,7 @@
       "estimated_atr": 245.9354,
       "estimate_updated_at": 1796771700000,
       "last_repriced_candle_close": 1796771700000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 26.51,
       "ema20": 47462.81,
       "ema50": 47387.64,
@@ -21766,7 +21766,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796772034862,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796770800000",
@@ -21787,7 +21787,7 @@
       "estimated_atr": 245.9354,
       "estimate_updated_at": 1796771700000,
       "last_repriced_candle_close": 1796771700000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 26.51,
       "ema20": 47462.81,
       "ema50": 47387.64,
@@ -21809,7 +21809,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796772034862,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796771700000",
@@ -21830,7 +21830,7 @@
       "estimated_atr": 245.9354,
       "estimate_updated_at": 1796771700000,
       "last_repriced_candle_close": 1796771700000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 26.51,
       "ema20": 47462.81,
       "ema50": 47387.63,
@@ -21846,7 +21846,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796772034862,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "LONG-15m-1796772600000",
@@ -21867,7 +21867,7 @@
       "estimated_atr": 240.2186,
       "estimate_updated_at": 1796772600000,
       "last_repriced_candle_close": 1796772600000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 25.34,
       "ema20": 47461.52,
       "ema50": 47390.04,
@@ -21883,7 +21883,7 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796772936661,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     },
     {
       "id": "SHORT-4H-1796774400000",
@@ -21904,7 +21904,7 @@
       "estimated_atr": 1786.5813,
       "estimate_updated_at": 1796774400000,
       "last_repriced_candle_close": 1796774400000,
-      "last_checked_ts": 1796780100000,
+      "last_checked_ts": 1796780400000,
       "adx": 36.53,
       "ema20": 47445.46,
       "ema50": 50438.61,
@@ -21920,10 +21920,10 @@
       "tp1_touched": false,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1796775336082,
-      "last_exit_bar_end": 1796780100000
+      "last_exit_bar_end": 1796780400000
     }
   ],
-  "updated_at": 1796780134824,
+  "updated_at": 1796780434701,
   "trend": {
     "1D": "SHORT",
     "4H": "YATAY",
