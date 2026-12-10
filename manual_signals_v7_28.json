@@ -22392,7 +22392,7 @@
       "estimated_atr": 670.7949,
       "estimate_updated_at": 1796896800000,
       "last_repriced_candle_close": 1796896800000,
-      "last_checked_ts": 1796898302971,
+      "last_checked_ts": 1796898340072,
       "adx": 28.03,
       "ema20": 48906.53,
       "ema50": 48568.14,
@@ -22429,7 +22429,7 @@
       "estimated_atr": 670.7949,
       "estimate_updated_at": 1796896800000,
       "last_repriced_candle_close": 1796896800000,
-      "last_checked_ts": 1796898302971,
+      "last_checked_ts": 1796898340072,
       "adx": 28.03,
       "ema20": 48906.53,
       "ema50": 48568.14,
@@ -22462,7 +22462,7 @@
       "estimated_atr": 670.7949,
       "estimate_updated_at": 1796896800000,
       "last_repriced_candle_close": 1796896800000,
-      "last_checked_ts": 1796898302971,
+      "last_checked_ts": 1796898340072,
       "adx": 28.03,
       "ema20": 48906.53,
       "ema50": 48568.11,
@@ -22471,7 +22471,7 @@
       "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order."
     }
   ],
-  "updated_at": 1796898302515,
+  "updated_at": 1796898339723,
   "trend": {
     "1D": "SHORT",
     "4H": "YATAY",
