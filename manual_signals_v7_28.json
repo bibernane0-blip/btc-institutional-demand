@@ -38789,7 +38789,7 @@
       "estimated_atr": 217.741,
       "estimate_updated_at": 1797815700000,
       "last_repriced_candle_close": 1797815700000,
-      "last_checked_ts": 1797816017954,
+      "last_checked_ts": 1797816047368,
       "adx": 33.86,
       "ema20": 46311.25,
       "ema50": 46475.98,
@@ -38798,7 +38798,7 @@
       "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order."
     }
   ],
-  "updated_at": 1797816018059,
+  "updated_at": 1797816047155,
   "trend": {
     "1D": "SHORT",
     "4H": "YATAY",
