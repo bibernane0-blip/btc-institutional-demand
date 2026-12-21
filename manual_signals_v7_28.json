@@ -35745,7 +35745,7 @@
       "estimated_atr": 266.8996,
       "estimate_updated_at": 1797635700000,
       "last_repriced_candle_close": 1797635700000,
-      "last_checked_ts": 1797822960000,
+      "last_checked_ts": 1797823200000,
       "adx": 32.28,
       "ema20": 45690.49,
       "ema50": 45402.69,
@@ -35767,7 +35767,7 @@
       "tp1_touched": true,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1797636347073,
-      "last_exit_bar_end": 1797822960000
+      "last_exit_bar_end": 1797823200000
     },
     {
       "id": "LONG-15m-1797635700000",
@@ -35788,7 +35788,7 @@
       "estimated_atr": 266.8996,
       "estimate_updated_at": 1797635700000,
       "last_repriced_candle_close": 1797635700000,
-      "last_checked_ts": 1797822960000,
+      "last_checked_ts": 1797823200000,
       "adx": 32.28,
       "ema20": 45690.49,
       "ema50": 45402.72,
@@ -35804,7 +35804,7 @@
       "tp1_touched": true,
       "fill_method": "OKX_TICKER_LAST_AT_SCAN",
       "fill_observed_at": 1797636347073,
-      "last_exit_bar_end": 1797822960000
+      "last_exit_bar_end": 1797823200000
     },
     {
       "id": "LONG-15m-1797636600000",
@@ -38955,7 +38955,7 @@
       "estimated_atr": 216.6056,
       "estimate_updated_at": 1797822900000,
       "last_repriced_candle_close": 1797822900000,
-      "last_checked_ts": 1797822993665,
+      "last_checked_ts": 1797823245862,
       "adx": 37.43,
       "ema20": 46091.23,
       "ema50": 46325.86,
@@ -38997,7 +38997,7 @@
       "estimated_atr": 216.6056,
       "estimate_updated_at": 1797822900000,
       "last_repriced_candle_close": 1797822900000,
-      "last_checked_ts": 1797822993665,
+      "last_checked_ts": 1797823245862,
       "adx": 37.43,
       "ema20": 46091.23,
       "ema50": 46325.86,
@@ -39035,7 +39035,7 @@
       "estimated_atr": 216.6056,
       "estimate_updated_at": 1797822900000,
       "last_repriced_candle_close": 1797822900000,
-      "last_checked_ts": 1797822993665,
+      "last_checked_ts": 1797823245862,
       "adx": 37.43,
       "ema20": 46091.23,
       "ema50": 46325.86,
@@ -39069,7 +39069,7 @@
       "estimated_atr": 216.6056,
       "estimate_updated_at": 1797822900000,
       "last_repriced_candle_close": 1797822900000,
-      "last_checked_ts": 1797822993665,
+      "last_checked_ts": 1797823245862,
       "adx": 37.43,
       "ema20": 46091.23,
       "ema50": 46325.88,
@@ -39078,7 +39078,7 @@
       "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order."
     }
   ],
-  "updated_at": 1797822992965,
+  "updated_at": 1797823245646,
   "trend": {
     "1D": "SHORT",
     "4H": "YATAY",
