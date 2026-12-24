@@ -43404,7 +43404,7 @@
       "estimated_atr": 149.4402,
       "estimate_updated_at": 1798093800000,
       "last_repriced_candle_close": 1798093800000,
-      "last_checked_ts": 1798094166666,
+      "last_checked_ts": 1798094445066,
       "adx": 30.0,
       "ema20": 47372.12,
       "ema50": 47207.43,
@@ -43437,7 +43437,7 @@
       "estimated_atr": 149.4402,
       "estimate_updated_at": 1798093800000,
       "last_repriced_candle_close": 1798093800000,
-      "last_checked_ts": 1798094166666,
+      "last_checked_ts": 1798094445066,
       "adx": 30.0,
       "ema20": 47372.12,
       "ema50": 47207.44,
@@ -43446,7 +43446,7 @@
       "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order."
     }
   ],
-  "updated_at": 1798094166500,
+  "updated_at": 1798094444804,
   "trend": {
     "1D": "YATAY",
     "4H": "LONG",
