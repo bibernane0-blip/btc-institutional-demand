@@ -2,48 +2,6 @@
   "version": "7.30",
   "signals": [
     {
-      "id": "SHORT-15m-1796290200000",
-      "side": "SHORT",
-      "trend_sources": [
-        "1H"
-      ],
-      "entry_timeframe": "15m",
-      "created_at": 1796290234925,
-      "signal_candle_close": 1796290200000,
-      "expires_at": 1796293800000,
-      "strategy_version": "7.30",
-      "limit_valid_bars": 4,
-      "limit_price": 55974.45,
-      "estimated_stop": 57252.69,
-      "estimated_tp1": 54057.08,
-      "estimated_tp2": 52139.72,
-      "estimated_atr": 511.2976,
-      "estimate_updated_at": 1796292900000,
-      "last_repriced_candle_close": 1796292900000,
-      "last_checked_ts": 1796293535668,
-      "adx": 60.18,
-      "ema20": 55974.45,
-      "ema50": 57420.42,
-      "ema200": 58941.1,
-      "status": "EXPIRED",
-      "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order.",
-      "limit_updates": [
-        {
-          "candle_close": 1796291100000,
-          "limit_price": 56533.3
-        },
-        {
-          "candle_close": 1796292000000,
-          "limit_price": 56199.69
-        },
-        {
-          "candle_close": 1796292900000,
-          "limit_price": 55974.45
-        }
-      ],
-      "closed_at": 1796293800000
-    },
-    {
       "id": "SHORT-15m-1796291100000",
       "side": "SHORT",
       "trend_sources": [
@@ -47043,7 +47001,7 @@
       "ema20": 47506.28,
       "ema50": 48229.38,
       "ema200": 49095.36,
-      "status": "WAITING",
+      "status": "EXPIRED",
       "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order.",
       "limit_updates": [
         {
@@ -47058,7 +47016,8 @@
           "candle_close": 1798853400000,
           "limit_price": 47506.28
         }
-      ]
+      ],
+      "closed_at": 1798854300000
     },
     {
       "id": "SHORT-15m-1798851600000",
@@ -47072,18 +47031,18 @@
       "expires_at": 1798855200000,
       "strategy_version": "7.30",
       "limit_valid_bars": 4,
-      "limit_price": 47506.28,
-      "estimated_stop": 48284.4,
-      "estimated_tp1": 46339.11,
-      "estimated_tp2": 45171.93,
-      "estimated_atr": 311.2462,
-      "estimate_updated_at": 1798853400000,
-      "last_repriced_candle_close": 1798853400000,
-      "last_checked_ts": 1798854050472,
-      "adx": 58.46,
-      "ema20": 47506.28,
-      "ema50": 48229.38,
-      "ema200": 49095.36,
+      "limit_price": 47479.2,
+      "estimated_stop": 48263.75,
+      "estimated_tp1": 46302.37,
+      "estimated_tp2": 45125.54,
+      "estimated_atr": 313.8208,
+      "estimate_updated_at": 1798854300000,
+      "last_repriced_candle_close": 1798854300000,
+      "last_checked_ts": 1798854346673,
+      "adx": 57.43,
+      "ema20": 47479.2,
+      "ema50": 48189.89,
+      "ema200": 49092.72,
       "status": "WAITING",
       "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order.",
       "limit_updates": [
@@ -47094,6 +47053,10 @@
         {
           "candle_close": 1798853400000,
           "limit_price": 47506.28
+        },
+        {
+          "candle_close": 1798854300000,
+          "limit_price": 47479.2
         }
       ]
     },
@@ -47109,24 +47072,28 @@
       "expires_at": 1798856100000,
       "strategy_version": "7.30",
       "limit_valid_bars": 4,
-      "limit_price": 47506.28,
-      "estimated_stop": 48284.4,
-      "estimated_tp1": 46339.11,
-      "estimated_tp2": 45171.93,
-      "estimated_atr": 311.2462,
-      "estimate_updated_at": 1798853400000,
-      "last_repriced_candle_close": 1798853400000,
-      "last_checked_ts": 1798854050472,
-      "adx": 58.46,
-      "ema20": 47506.28,
-      "ema50": 48229.38,
-      "ema200": 49095.36,
+      "limit_price": 47479.2,
+      "estimated_stop": 48263.75,
+      "estimated_tp1": 46302.37,
+      "estimated_tp2": 45125.54,
+      "estimated_atr": 313.8208,
+      "estimate_updated_at": 1798854300000,
+      "last_repriced_candle_close": 1798854300000,
+      "last_checked_ts": 1798854346673,
+      "adx": 57.43,
+      "ema20": 47479.2,
+      "ema50": 48189.89,
+      "ema200": 49092.72,
       "status": "WAITING",
       "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order.",
       "limit_updates": [
         {
           "candle_close": 1798853400000,
           "limit_price": 47506.28
+        },
+        {
+          "candle_close": 1798854300000,
+          "limit_price": 47479.2
         }
       ]
     },
@@ -47142,23 +47109,56 @@
       "expires_at": 1798857000000,
       "strategy_version": "7.30",
       "limit_valid_bars": 4,
-      "limit_price": 47506.28,
-      "estimated_stop": 48284.4,
-      "estimated_tp1": 46339.11,
-      "estimated_tp2": 45171.93,
-      "estimated_atr": 311.2462,
-      "estimate_updated_at": 1798853400000,
-      "last_repriced_candle_close": 1798853400000,
-      "last_checked_ts": 1798854050472,
-      "adx": 58.46,
-      "ema20": 47506.28,
-      "ema50": 48229.37,
-      "ema200": 49057.89,
+      "limit_price": 47479.2,
+      "estimated_stop": 48263.75,
+      "estimated_tp1": 46302.37,
+      "estimated_tp2": 45125.54,
+      "estimated_atr": 313.8208,
+      "estimate_updated_at": 1798854300000,
+      "last_repriced_candle_close": 1798854300000,
+      "last_checked_ts": 1798854346673,
+      "adx": 57.43,
+      "ema20": 47479.2,
+      "ema50": 48189.89,
+      "ema200": 49092.72,
+      "status": "WAITING",
+      "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order.",
+      "limit_updates": [
+        {
+          "candle_close": 1798854300000,
+          "limit_price": 47479.2
+        }
+      ]
+    },
+    {
+      "id": "SHORT-15m-1798854300000",
+      "side": "SHORT",
+      "trend_sources": [
+        "1H"
+      ],
+      "entry_timeframe": "15m",
+      "created_at": 1798854346199,
+      "signal_candle_close": 1798854300000,
+      "expires_at": 1798857900000,
+      "strategy_version": "7.30",
+      "limit_valid_bars": 4,
+      "limit_price": 47479.2,
+      "estimated_stop": 48263.75,
+      "estimated_tp1": 46302.37,
+      "estimated_tp2": 45125.54,
+      "estimated_atr": 313.8208,
+      "estimate_updated_at": 1798854300000,
+      "last_repriced_candle_close": 1798854300000,
+      "last_checked_ts": 1798854346199,
+      "adx": 57.43,
+      "ema20": 47479.2,
+      "ema50": 48189.87,
+      "ema200": 49039.66,
       "status": "WAITING",
       "note": "MANUAL ONLY. Limit price is a watch level, not an exchange order."
     }
   ],
-  "updated_at": 1798854050230,
+  "updated_at": 1798854346199,
   "trend": {
     "1D": "LONG",
     "4H": "YATAY",
